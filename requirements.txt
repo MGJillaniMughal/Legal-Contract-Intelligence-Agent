@@ -1,0 +1,44 @@
+# ── Core Framework ────────────────────────────────────────────────────────────
+fastapi
+uvicorn[standard]
+python-multipart
+httpx
+
+# ── Environment & Config ──────────────────────────────────────────────────────
+python-dotenv
+pydantic
+pydantic-settings
+
+# ── Database ──────────────────────────────────────────────────────────────────
+asyncpg
+sqlalchemy[asyncio]
+alembic
+psycopg2-binary
+
+# ── LLM & Embeddings ─────────────────────────────────────────────────────────
+openai
+langchain-core
+langchain-openai
+langchain-community
+langchain-text-splitters
+langgraph
+
+# ── Vector Store ─────────────────────────────────────────────────────────────
+pinecone-client
+
+# ── Retrieval & Reranking ─────────────────────────────────────────────────────
+rank-bm25
+sentence-transformers
+
+# ── PDF Parsing ───────────────────────────────────────────────────────────────
+PyMuPDF
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+numpy
+tiktoken
+python-dateutil
+aiofiles
+
+# ── Report Generation ─────────────────────────────────────────────────────────
+markdown
+weasyprint

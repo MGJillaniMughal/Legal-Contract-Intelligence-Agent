@@ -21,8 +21,7 @@
 
 ---
 
-![Legal Contract Intelligence Agent UI](https://i.imgur.com/placeholder-screenshot.png)
-*Replace with an actual screenshot of your running UI*
+![Legal Contract Intelligence Agent UI](Project-UI.png)
 
 </div>
 
